@@ -1,0 +1,417 @@
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap');
+
+:root {
+  --bg: #071D18;
+  --surface: #0D2B23;
+  --surface-light: #143A2E;
+  --green: #35C98B;
+  --mint: #B5F5D5;
+  --white: #F1FFF8;
+  --muted: #91B7A7;
+  --border: #ffffff16;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  padding: 24px;
+  background: var(--bg);
+  color: var(--white);
+  font-family: 'DM Sans', sans-serif;
+  overflow-x: hidden;
+}
+
+.glow {
+  position: fixed;
+  width: 350px;
+  height: 350px;
+  border-radius: 50%;
+  filter: blur(120px);
+  opacity: .15;
+  pointer-events: none;
+  z-index: 0;
+}
+
+.glow-one {
+  background: #16A36B;
+  top: -150px;
+  left: -120px;
+}
+
+.glow-two {
+  background: #35C98B;
+  right: -150px;
+  bottom: -160px;
+}
+
+.app {
+  max-width: 900px;
+  margin: auto;
+  position: relative;
+  z-index: 1;
+}
+
+.navbar,
+.welcome-row,
+.section-heading,
+.progress-heading,
+.weekly-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+}
+
+.navbar {
+  padding: 15px 0 25px;
+  border-bottom: 1px solid var(--border);
+}
+
+.logo {
+  color: var(--white);
+  font: 700 24px 'Space Grotesk', sans-serif;
+  text-decoration: none;
+}
+
+.logo span,
+.hero h1 span {
+  color: var(--green);
+}
+
+.date-badge,
+.habit-count {
+  color: var(--muted);
+  font-size: 10px;
+  letter-spacing: 1.5px;
+}
+
+.hero {
+  padding: 42px 0 35px;
+}
+
+.eyebrow {
+  color: var(--green);
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 2.5px;
+}
+
+.hero h1 {
+  margin: 15px 0;
+  font: 700 clamp(32px, 6vw, 49px) 'Space Grotesk', sans-serif;
+  line-height: 1.15;
+}
+
+.subtitle,
+.muted {
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+.welcome-row {
+  margin-bottom: 18px;
+}
+
+.welcome-row h2,
+.section-heading h2 {
+  font: 600 22px 'Space Grotesk', sans-serif;
+  margin: 7px 0;
+}
+
+.streak-card {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 13px 18px;
+  border: 1px solid #d6a84a33;
+  border-radius: 12px;
+  background: #3b301b55;
+}
+
+.streak-card > span {
+  font-size: 28px;
+}
+
+.streak-card strong,
+.streak-card small {
+  display: block;
+}
+
+.streak-card strong {
+  color: #eac66e;
+  font: 700 23px 'Space Grotesk', sans-serif;
+}
+
+.streak-card small {
+  color: #c6b27e;
+  font-size: 9px;
+  letter-spacing: 1px;
+}
+
+.overview {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr;
+  gap: 13px;
+  margin-bottom: 35px;
+}
+
+.overview-card,
+.habit-section,
+.weekly-card {
+  padding: 20px;
+  border: 1px solid var(--border);
+  border-radius: 15px;
+  background: linear-gradient(145deg, #14392d, #0c251e);
+}
+
+.overview-card small,
+.overview-card span {
+  display: block;
+  color: var(--muted);
+  font-size: 10px;
+}
+
+.overview-card > strong {
+  display: block;
+  margin: 13px 0 5px;
+  color: var(--mint);
+  font: 700 29px 'Space Grotesk', sans-serif;
+}
+
+.progress-heading {
+  font-size: 10px;
+  letter-spacing: 1px;
+  color: var(--muted);
+}
+
+.progress-heading strong {
+  color: var(--mint);
+  font: 700 22px 'Space Grotesk', sans-serif;
+}
+
+.progress-track {
+  height: 9px;
+  margin: 17px 0 10px;
+  border-radius: 20px;
+  background: #ffffff15;
+  overflow: hidden;
+}
+
+.progress-fill {
+  height: 100%;
+  width: 0;
+  border-radius: 20px;
+  background: linear-gradient(90deg, #159c69, #8df0bd);
+  transition: width .4s ease;
+}
+
+.main-progress p {
+  color: var(--muted);
+  font-size: 11px;
+}
+
+.habit-section,
+.weekly-section {
+  margin-bottom: 35px;
+}
+
+.section-heading {
+  margin-bottom: 18px;
+}
+
+.add-form {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 18px;
+}
+
+.add-form input {
+  flex: 1;
+  min-width: 0;
+  padding: 14px;
+  border: 1px solid var(--border);
+  border-radius: 9px;
+  outline: none;
+  background: #071f18;
+  color: white;
+  font: inherit;
+  font-size: 13px;
+}
+
+.add-form input:focus {
+  border-color: var(--green);
+}
+
+.add-form button {
+  border: none;
+  border-radius: 9px;
+  padding: 0 18px;
+  background: linear-gradient(100deg, #35C98B, #9AEBC5);
+  color: #062419;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 1px;
+  cursor: pointer;
+}
+
+.habit-list {
+  display: grid;
+  gap: 10px;
+}
+
+.habit-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 15px;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  background: #ffffff08;
+}
+
+.habit-item.done {
+  border-color: #35C98B44;
+  background: #35C98B0c;
+}
+
+.habit-check {
+  width: 21px;
+  height: 21px;
+  accent-color: var(--green);
+  cursor: pointer;
+}
+
+.habit-name {
+  flex: 1;
+  overflow-wrap: anywhere;
+  font-size: 13px;
+}
+
+.done .habit-name {
+  color: var(--muted);
+  text-decoration: line-through;
+}
+
+.delete-btn {
+  border: none;
+  background: transparent;
+  color: #dc8e8e;
+  font-size: 19px;
+  cursor: pointer;
+  padding: 4px;
+}
+
+.empty {
+  padding: 25px;
+  text-align: center;
+  color: var(--muted);
+  font-size: 13px;
+}
+
+.empty span {
+  display: block;
+  font-size: 30px;
+  margin-bottom: 10px;
+}
+
+.weekly-card {
+  padding: 22px;
+}
+
+.weekly-chart {
+  height: 145px;
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  align-items: end;
+  gap: 12px;
+  padding-top: 10px;
+}
+
+.bar-column {
+  display: flex;
+  height: 100%;
+  flex-direction: column;
+  align-items: center;
+  justify-content: end;
+  gap: 8px;
+}
+
+.bar {
+  width: 100%;
+  max-width: 38px;
+  min-height: 4px;
+  border-radius: 6px 6px 2px 2px;
+  background: linear-gradient(180deg, #8df0bd, #159c69);
+  transition: height .3s;
+}
+
+.bar-label {
+  color: var(--muted);
+  font-size: 10px;
+}
+
+.weekly-footer {
+  border-top: 1px solid var(--border);
+  margin-top: 20px;
+  padding-top: 17px;
+  color: var(--muted);
+  font-size: 12px;
+}
+
+.weekly-footer strong {
+  color: var(--mint);
+  font: 700 22px 'Space Grotesk', sans-serif;
+}
+
+footer {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 20px 0;
+  border-top: 1px solid var(--border);
+  color: var(--muted);
+  font-size: 9px;
+  letter-spacing: 1px;
+}
+
+@media (max-width: 650px) {
+  body {
+    padding: 15px;
+  }
+
+  .overview {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .main-progress {
+    grid-column: 1 / -1;
+  }
+
+  .add-form {
+    flex-direction: column;
+  }
+
+  .add-form button {
+    padding: 14px;
+  }
+
+  .habit-section,
+  .weekly-card {
+    padding: 15px;
+  }
+
+  .weekly-chart {
+    gap: 7px;
+  }
+
+  footer {
+    font-size: 8px;
+  }
+}

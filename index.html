@@ -1,0 +1,120 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#071D18">
+  <title>DisciplineTrack | Build Your Discipline</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="glow glow-one"></div>
+  <div class="glow glow-two"></div>
+
+  <main class="app">
+    <nav class="navbar">
+      <a href="#" class="logo">Discipline<span>Track.</span></a>
+      <span class="date-badge" id="todayDate">TODAY</span>
+    </nav>
+
+    <header class="hero">
+      <p class="eyebrow">CONSISTENCY BUILDS GREATNESS</p>
+      <h1>Own your day.<br><span>Build your future.</span></h1>
+      <p class="subtitle">Small daily actions. Extraordinary long-term results.</p>
+    </header>
+
+    <section class="welcome-row">
+      <div>
+        <p class="eyebrow">YOUR DAILY WORKSPACE</p>
+        <h2>Today's habits</h2>
+        <p id="dateText" class="muted">Let's make today count.</p>
+      </div>
+      <div class="streak-card">
+        <span>🔥</span>
+        <div>
+          <strong id="streakCount">0</strong>
+          <small>DAY STREAK</small>
+        </div>
+      </div>
+    </section>
+
+    <section class="overview">
+      <div class="overview-card main-progress">
+        <div class="progress-heading">
+          <span>DAILY PROGRESS</span>
+          <strong id="progressPercent">0%</strong>
+        </div>
+        <div class="progress-track">
+          <div id="progressBar" class="progress-fill"></div>
+        </div>
+        <p id="progressText">0 of 0 habits completed</p>
+      </div>
+
+      <div class="overview-card">
+        <small>TOTAL HABITS</small>
+        <strong id="totalHabits">0</strong>
+        <span>Created habits</span>
+      </div>
+
+      <div class="overview-card">
+        <small>COMPLETED</small>
+        <strong id="completedHabits">0</strong>
+        <span>Today's wins</span>
+      </div>
+    </section>
+
+    <section class="habit-section">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">DAILY ROUTINE</p>
+          <h2>My habits</h2>
+        </div>
+        <span class="habit-count" id="habitCount">0 HABITS</span>
+      </div>
+
+      <form id="habitForm" class="add-form">
+        <input
+          type="text"
+          id="habitInput"
+          placeholder="Add a new habit..."
+          maxlength="60"
+          required
+        >
+        <button type="submit">+ ADD HABIT</button>
+      </form>
+
+      <div id="habitList" class="habit-list">
+        <div class="empty">
+          <span>🌱</span>
+          <p>No habits yet. Add your first habit!</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="weekly-section">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">YOUR CONSISTENCY</p>
+          <h2>Weekly overview</h2>
+        </div>
+        <span class="habit-count">LAST 7 DAYS</span>
+      </div>
+
+      <div class="weekly-card">
+        <div id="weeklyChart" class="weekly-chart"></div>
+        <div class="weekly-footer">
+          <span>Weekly completion rate</span>
+          <strong id="weeklyRate">0%</strong>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <span>DISCIPLINETRACK © 2026</span>
+      <span>DISCIPLINE OVER MOTIVATION.</span>
+    </footer>
+  </main>
+</body>
+</html>
